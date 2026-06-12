@@ -1,0 +1,9 @@
+unsloth
+unsloth_zoo
+torch
+transformers
+peft
+trl
+pydantic-settings
+structlog
+datasets
